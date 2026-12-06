@@ -1,1 +1,0 @@
-import{bt as e,gt as t}from"./utils-CgYTOAbh.js";import{It as n,Lt as r}from"./useScrollLock-B0mKfpxC.js";var i=e(t(),1);function a(e,t){let a=i.useRef(e),o=r(t);n(()=>{a.current!==e&&o(a.current),a.current=e},[e,o])}export{a as t};
