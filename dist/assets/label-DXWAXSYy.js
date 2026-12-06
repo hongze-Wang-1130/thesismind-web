@@ -1,0 +1,1 @@
+import{t as e,vt as t,yt as n}from"./utils-TmtLg7O7.js";n();var r=t();function i({className:t,...n}){return(0,r.jsx)(`label`,{"data-slot":`label`,className:e(`flex items-center gap-2 text-sm leading-none font-medium select-none`,t),...n})}export{i as t};
